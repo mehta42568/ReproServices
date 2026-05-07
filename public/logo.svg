@@ -1,0 +1,24 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="60" cy="60" r="58" fill="#f0f4ff" stroke="#6366f1" stroke-width="2"/>
+  
+  <!-- Printer body -->
+  <rect x="25" y="40" width="70" height="50" rx="4" fill="#6366f1" stroke="#4f46e5" stroke-width="2"/>
+  
+  <!-- Paper slot -->
+  <rect x="30" y="45" width="60" height="8" fill="#e0e7ff"/>
+  
+  <!-- Output tray -->
+  <rect x="25" y="92" width="70" height="6" rx="2" fill="#4f46e5"/>
+  
+  <!-- Paper sheet coming out -->
+  <rect x="35" y="60" width="50" height="35" fill="#ffffff" stroke="#6366f1" stroke-width="2" rx="2"/>
+  <line x1="40" y1="70" x2="85" y2="70" stroke="#6366f1" stroke-width="1" opacity="0.5"/>
+  <line x1="40" y1="78" x2="85" y2="78" stroke="#6366f1" stroke-width="1" opacity="0.5"/>
+  <line x1="40" y1="86" x2="75" y2="86" stroke="#6366f1" stroke-width="1" opacity="0.5"/>
+  
+  <!-- Control buttons -->
+  <circle cx="48" cy="52" r="2" fill="#ffffff"/>
+  <circle cx="60" cy="52" r="2" fill="#ffffff"/>
+  <circle cx="72" cy="52" r="2" fill="#ffffff"/>
+</svg>
