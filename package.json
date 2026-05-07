@@ -9,6 +9,7 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@netlify/plugin-nextjs": "^5.15.10",
     "@prisma/client": "^7.8.0",
     "lucide-react": "^1.14.0",
     "next": "16.2.4",
